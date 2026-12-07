@@ -1,0 +1,2 @@
+method,AUROC,AP,ECE,Brier,mean_confidence,accuracy,overconfidence_gap,n_questions
+self_reported_uncertainty,0.7141982864137086,0.7263543003851092,0.45384999999999986,0.44080705000000003,0.88385,0.43,0.45385000000000003,100

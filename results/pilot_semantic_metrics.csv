@@ -1,0 +1,5 @@
+method,AUROC,AP,n_questions
+discrete_semantic_entropy,0.83578131374949,0.8648035533604294,100
+normalized_discrete_semantic_entropy,0.83578131374949,0.8648035533604294,100
+maximum_cluster_uncertainty,0.8368013055895553,0.8654580896686159,100
+probability_weighted_semantic_entropy,0.8388412892696859,0.8709744213711386,100
