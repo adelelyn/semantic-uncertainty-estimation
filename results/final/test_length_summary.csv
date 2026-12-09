@@ -1,0 +1,5 @@
+,main_answer_tokens,main_answer_tokens,main_answer_tokens,main_answer_tokens,main_answer_tokens,mean_sampled_tokens,mean_sampled_tokens,mean_sampled_tokens,mean_sampled_tokens,mean_sampled_tokens
+,mean,median,std,min,max,mean,median,std,min,max
+is_correct_em,,,,,,,,,,
+0,7.3119266055045875,5.0,7.077823222362553,2,64,7.056651376146789,5.0,5.795656461386569,2.0,37.3
+1,3.9945054945054945,4.0,1.4545350482478228,2,11,4.052197802197802,4.0,1.475799490809997,2.0,11.0

@@ -1,0 +1,31 @@
+split,method,family,score_column,auroc,average_precision,aurc
+validation,Jaccard Uncertainty,Lexical,jaccard_uncertainty,0.8493043205356209,0.8884687115863065,0.37469599230439476
+validation,ROUGE-L Uncertainty,Lexical,rouge_l_uncertainty,0.856156501726122,0.8900359190373928,0.3713220764958056
+validation,Lexical Entropy,Lexical,lexical_entropy,0.8536457788471598,0.8920133819855184,0.3730910844212469
+validation,Unique Answer Uncertainty,Lexical,unique_answer_uncertainty,0.8570980228057329,0.8863442714891906,0.37163624228370024
+validation,Self-reported Uncertainty,Self-reported,self_reported_uncertainty,0.6901349513547443,0.7380953755154085,0.4647602097790694
+validation,Sequence NLL,Predictive,sequence_nll,0.906684799665237,0.942804477112462,0.30296937068535157
+validation,Mean Token NLL,Predictive,mean_token_nll,0.872999267705827,0.914633211321839,0.32058747669052323
+validation,Sampled Mean NLL,Predictive,predictive_entropy,0.902291034627053,0.9379712562525614,0.3046762593766742
+validation,Length-normalized Sampled Mean NLL,Predictive,length_normalized_predictive_entropy,0.8762422847578201,0.9149296239069489,0.3183627156300686
+validation,Discrete Semantic Entropy,Semantic,discrete_semantic_entropy,0.8348153572549429,0.8729507380354823,0.3937684405205144
+validation,Maximum Cluster Uncertainty,Semantic,maximum_cluster_uncertainty,0.8327230881891411,0.8664442616555592,0.3943496659706645
+validation,Probability-weighted Semantic Entropy,Semantic,probability_weighted_semantic_entropy,0.8385814415733863,0.8789060718039565,0.39238837425395495
+validation,Main Answer Length,Baseline,main_answer_tokens,0.7041008473689716,0.7997959330260549,0.48059930171959275
+validation,Mean Sampled Answer Length,Baseline,mean_sampled_tokens,0.7042577675489068,0.8116395190333023,0.4672766211802941
+validation,Controlled Lexical Entropy,Lexical,raw_lexical_entropy,0.8542734595669004,0.8927310504529501,0.372865536496392
+test,Jaccard Uncertainty,Lexical,jaccard_uncertainty,0.7634653190845851,0.7875710655851744,0.3783483137997989
+test,ROUGE-L Uncertainty,Lexical,rouge_l_uncertainty,0.768833803810868,0.7865873103884422,0.37427729964982137
+test,Lexical Entropy,Lexical,lexical_entropy,0.7745173404577075,0.805733586175355,0.3740159701368429
+test,Unique Answer Uncertainty,Lexical,unique_answer_uncertainty,0.7758216554088114,0.7963888884904322,0.3735229034575188
+test,Self-reported Uncertainty,Self-reported,self_reported_uncertainty,0.7179434670833754,0.7147691342404222,0.3671195198890419
+test,Sequence NLL,Predictive,sequence_nll,0.8517239641092852,0.8804874555520406,0.2828696163943673
+test,Mean Token NLL,Predictive,mean_token_nll,0.8228400040326646,0.8404036092838432,0.2950526974513268
+test,Sampled Mean NLL,Predictive,predictive_entropy,0.8491531404375441,0.8757810443261826,0.28386637062929654
+test,Length-normalized Sampled Mean NLL,Predictive,length_normalized_predictive_entropy,0.8293804819034176,0.8486907296204169,0.29233513846616754
+test,Discrete Semantic Entropy,Semantic,discrete_semantic_entropy,0.7669907500756125,0.7939480280231463,0.38085731803804895
+test,Maximum Cluster Uncertainty,Semantic,maximum_cluster_uncertainty,0.7635346305071076,0.7822898806811686,0.3819702576194648
+test,Probability-weighted Semantic Entropy,Semantic,probability_weighted_semantic_entropy,0.7639441980038311,0.7896903304890397,0.3817877591705727
+test,Main Answer Length,Baseline,main_answer_tokens,0.6682881338844642,0.729609167202262,0.44757245493329656
+test,Mean Sampled Answer Length,Baseline,mean_sampled_tokens,0.6916744379473737,0.7534058092606113,0.42248852109222385
+test,Controlled Lexical Entropy,Lexical,raw_lexical_entropy,0.7726459320496019,0.8046000468317398,0.37518237088716305

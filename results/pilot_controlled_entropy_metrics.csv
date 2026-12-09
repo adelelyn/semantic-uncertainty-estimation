@@ -1,0 +1,4 @@
+method,score_column,auroc,average_precision,aurc
+Original Lexical Entropy,lexical_entropy,0.8743370053039574,0.8996374028475559,0.3233200405676497
+Controlled Lexical Entropy,raw_lexical_entropy,0.8755609955120358,0.9009991409821472,0.3228530890958784
+Controlled Semantic Entropy,controlled_semantic_entropy,0.83578131374949,0.8648035533604294,0.3600305609972931

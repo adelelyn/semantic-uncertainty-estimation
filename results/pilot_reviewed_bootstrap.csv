@@ -1,0 +1,6 @@
+method_a,method_b,delta_auroc,ci_low,ci_high,conclusion
+Discrete Semantic Entropy,Controlled Lexical Entropy,0.009957325746799417,-0.03580488383119971,0.04932432432432431,Inconclusive
+Discrete Semantic Entropy,Self-reported Uncertainty,0.15196775723091527,0.06590208629682318,0.23544926505452807,A better
+Discrete Semantic Entropy,Predictive Entropy,-0.02228544333807503,-0.06946420104314832,0.01944049312470353,Inconclusive
+Probability-weighted Semantic Entropy,Discrete Semantic Entropy,0.0054528212422949585,-0.004510431484115757,0.01992057847320999,Inconclusive
+Predictive Entropy,Sequence NLL,0.012328117591275611,-0.004267425320056861,0.03082029397818875,Inconclusive

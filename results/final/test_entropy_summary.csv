@@ -1,0 +1,5 @@
+,raw_lexical_entropy,raw_lexical_entropy,raw_lexical_entropy,controlled_semantic_entropy,controlled_semantic_entropy,controlled_semantic_entropy,entropy_reduction,entropy_reduction,entropy_reduction,relative_entropy_reduction,relative_entropy_reduction,relative_entropy_reduction
+,mean,median,std,mean,median,std,mean,median,std,mean,median,std
+is_correct_em,,,,,,,,,,,,
+0,0.7602451407060882,0.6560217633297167,0.6814065567095143,0.6618905090609157,0.6108643020548935,0.6378469677658278,0.09835463164517241,0.0,0.21786985059325756,0.09655667269512481,0.0,0.23683442497512994
+1,0.14093633227296284,-0.0,0.30245835680619026,0.09929710323840124,-0.0,0.2575888306785027,0.04163922903456159,0.0,0.1374277414155369,0.07433126977822717,0.0,0.2508518648748534

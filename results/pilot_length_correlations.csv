@@ -1,0 +1,9 @@
+uncertainty,length_feature,spearman_rho,p_value
+sequence_nll,main_answer_tokens,0.48647517496627185,2.873096099671601e-07
+sequence_nll,mean_sampled_tokens,0.448617024340341,2.8540871525784654e-06
+mean_token_nll,main_answer_tokens,0.21137459095934588,0.03476489982332383
+mean_token_nll,mean_sampled_tokens,0.19439026787931676,0.052624138374642755
+predictive_entropy,main_answer_tokens,0.4864569414918663,2.8764695467098067e-07
+predictive_entropy,mean_sampled_tokens,0.448617024340341,2.8540871525784654e-06
+length_normalized_predictive_entropy,main_answer_tokens,0.26102434176580097,0.008714231473676502
+length_normalized_predictive_entropy,mean_sampled_tokens,0.2083734021924604,0.03748600256434483

@@ -1,0 +1,2 @@
+mean_confidence,accuracy,overconfidence_gap,ece,brier_score
+0.876975,0.455,0.42197499999999993,0.42364250000000003,0.41335840500000004
