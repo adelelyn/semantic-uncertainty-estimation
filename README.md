@@ -29,7 +29,7 @@ Research project exploring uncertainty estimation methods for detecting incorrec
 - `notebooks/` — experiments and analysis
 - `results/` — experimental results
 - `configs/` — experiment configurations
-- `data/` — datasets and generated responses (stored locally)
+- `data/` — datasets, generated responses, and intermediate artifacts (stored locally)
 
 ## Environment Setup
 
@@ -43,7 +43,15 @@ conda activate semantic_uncertainty
 pip install -r requirements.txt
 ```
 
-Response generation uses MLX and requires Apple Silicon. Semantic similarity experiments use PyTorch.
+Response generation uses MLX for Apple Silicon. Semantic similarity experiments use PyTorch.
+
+## Data Availability
+
+All data and intermediate artifacts used in the experiments are available on [Yandex Disk](https://disk.360.yandex.ru/d/7CLP3JObX44MPQ).
+
+Download the required files and place them in the corresponding project directories, preserving the original folder structure.
+
+Raw datasets and generated data are stored separately from the GitHub repository.
 
 ## Reproducing the Experiments
 
@@ -53,26 +61,41 @@ Start JupyterLab:
 jupyter lab
 ```
 
-To prepare the dataset:
+### Comparison of Uncertainty Estimation Methods
+
+To generate responses from scratch, run data preparation:
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace notebooks/02_data_preparation.ipynb
 ```
 
-To generate responses, set `MODE = "full"` and `ALLOW_GENERATION = True` in `03_response_generation.ipynb`, then run:
+Set `MODE = "full"` and `ALLOW_GENERATION = True` in `03_response_generation.ipynb`.
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 notebooks/03_response_generation.ipynb
 ```
 
-To calculate uncertainty scores:
+Alternatively, download the precomputed generations from the provided data storage and keep `ALLOW_GENERATION = False`.
+
+To reproduce the main results using the required data artifacts, run:
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 notebooks/04_uncertainty_estimation.ipynb
+jupyter nbconvert --to notebook --execute --inplace notebooks/05_correctness_evaluation.ipynb
+jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 notebooks/07_final_evaluation.ipynb
+jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 notebooks/08_ablation_study.ipynb
 ```
 
-With the required intermediate data and correctness annotations available, reproduce the main evaluation:
+### Comparison of Semantic Clustering Approaches
 
-```bash
-jupyter nbconvert --to notebook --execute --inplace notebooks/05_correctness_evaluation.ipynb
-jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1
+Before running the semantic clustering experiments, generate responses using Qwen3-8B as described in the previous section, or download the precomputed `.jsonl` files from Yandex Disk.
+
+Run the semantic entropy comparison and visualization notebooks.
+
+### Correlation and Ensemble Analysis
+
+Run the correlation, complementarity, and ensemble notebooks using the uncertainty scores obtained in the first experiment or downloaded from Yandex Disk.
+
+## Reproducibility
+
+Experimental results are available in `results/`. The original experimental pipeline is preserved in the `archive/pre-refactoring` branch.
