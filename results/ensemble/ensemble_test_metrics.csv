@@ -1,0 +1,11 @@
+name,combination,ensemble,params,cv_auroc,test_auroc,test_ap,delta_auroc,delta_ap
+Sequence NLL,Baseline,Baseline,,0.9069666666666667,0.8517239641092852,0.8804874555520406,0.0,0.0
+Probability + Semantic | Logistic regression,Probability + Semantic,Logistic regression,10,0.9080208333333333,0.85186258695433,0.8806465660895659,0.00013862284504484457,0.0001591105375253754
+Lexical + Probability + Verbalized | Weighted averaging,Lexical + Probability + Verbalized,Weighted averaging,[0. 1. 0.],0.9069666666666667,0.8517239641092852,0.8804874555520406,0.0,0.0
+Lexical + Probability + Semantic + Verbalized | Weighted averaging,Lexical + Probability + Semantic + Verbalized,Weighted averaging,[0.  0.9 0.1 0. ],0.9080208333333333,0.8516357495715294,0.8802296258143016,-8.821453775575971e-05,-0.0002578297377389127
+Probability + Semantic | Weighted averaging,Probability + Semantic,Weighted averaging,[0.9 0.1],0.9080208333333333,0.8516357495715294,0.8802296258143016,-8.821453775575971e-05,-0.0002578297377389127
+Lexical + Probability + Semantic | Weighted averaging,Lexical + Probability + Semantic,Weighted averaging,[0.  0.9 0.1],0.9080208333333333,0.8516357495715294,0.8802296258143016,-8.821453775575971e-05,-0.0002578297377389127
+Probability + Semantic + Verbalized | Weighted averaging,Probability + Semantic + Verbalized,Weighted averaging,[0.9 0.1 0. ],0.9080208333333333,0.8516357495715294,0.8802296258143016,-8.821453775575971e-05,-0.0002578297377389127
+Probability + Semantic | Rank averaging,Probability + Semantic,Rank averaging,,0.9067187499999999,0.8493736767819338,0.8749748859469533,-0.00235028732735143,-0.005512569605087281
+Lexical + Probability + Semantic | Equal-weight averaging,Lexical + Probability + Semantic,Equal-weight averaging,,0.9038291666666668,0.8486301542494203,0.8753037513154771,-0.003093809859864849,-0.005183704236563447
+Lexical + Semantic + Verbalized | Weighted averaging,Lexical + Semantic + Verbalized,Weighted averaging,[0.5 0.4 0.1],0.8689562500000001,0.8257006754713175,0.8482038308140039,-0.026023288637967656,-0.0322836247380367
