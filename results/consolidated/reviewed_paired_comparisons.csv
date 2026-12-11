@@ -1,0 +1,28 @@
+method_a,method_b,column_a,column_b,metric,delta,ci_low,ci_high,conclusion
+Discrete Semantic Entropy,Lexical Entropy,discrete_semantic_entropy,lexical_entropy,auroc,0.01764313794839012,0.007253734033436166,0.02785034619727121,A better
+Discrete Semantic Entropy,Lexical Entropy,discrete_semantic_entropy,lexical_entropy,average_precision,0.038261724494949356,0.017833808336591286,0.057629846264830586,A better
+Discrete Semantic Entropy,Lexical Entropy,discrete_semantic_entropy,lexical_entropy,aurc,0.007957661761067408,0.0009681002549533802,0.014218910067633095,A better
+Discrete Semantic Entropy,Controlled Lexical Entropy,discrete_semantic_entropy,raw_lexical_entropy,auroc,0.01816345408295117,0.007071793424292408,0.02870954797110709,A better
+Discrete Semantic Entropy,Controlled Lexical Entropy,discrete_semantic_entropy,raw_lexical_entropy,average_precision,0.03832687661924372,0.018154358684900174,0.05735397454378913,A better
+Discrete Semantic Entropy,Controlled Lexical Entropy,discrete_semantic_entropy,raw_lexical_entropy,aurc,0.008172125267013525,0.0004428163293634158,0.014798225438240697,A better
+Discrete Semantic Entropy,Self-reported Uncertainty,discrete_semantic_entropy,self_reported_uncertainty,auroc,0.0460802851196388,0.01044279583202981,0.08242572742236053,A better
+Discrete Semantic Entropy,Self-reported Uncertainty,discrete_semantic_entropy,self_reported_uncertainty,average_precision,0.09132963746859657,0.045727499832281374,0.13927999175664643,A better
+Discrete Semantic Entropy,Self-reported Uncertainty,discrete_semantic_entropy,self_reported_uncertainty,aurc,-0.00910157576000209,-0.03285600130132647,0.015203450527721997,Inconclusive
+Discrete Semantic Entropy,Sampled Mean NLL,discrete_semantic_entropy,predictive_entropy,auroc,-0.04470977922272246,-0.06288105505148751,-0.02760013535021023,B better
+Discrete Semantic Entropy,Sampled Mean NLL,discrete_semantic_entropy,predictive_entropy,average_precision,-0.03528166645852904,-0.057259925276318374,-0.014613696889219555,B better
+Discrete Semantic Entropy,Sampled Mean NLL,discrete_semantic_entropy,predictive_entropy,aurc,-0.05971215316312903,-0.07484111662820393,-0.0448123772558715,B better
+Probability-weighted Semantic Entropy,Discrete Semantic Entropy,probability_weighted_semantic_entropy,discrete_semantic_entropy,auroc,-0.0050637302245861715,-0.010189014187966755,6.971556051420707e-06,Inconclusive
+Probability-weighted Semantic Entropy,Discrete Semantic Entropy,probability_weighted_semantic_entropy,discrete_semantic_entropy,average_precision,-0.008218167759585282,-0.021172174852217764,0.006733209042576457,Inconclusive
+Probability-weighted Semantic Entropy,Discrete Semantic Entropy,probability_weighted_semantic_entropy,discrete_semantic_entropy,aurc,-0.0016764649425387024,-0.0033857968957788595,2.586011209421361e-05,Inconclusive
+Sampled Mean NLL,Sequence NLL,predictive_entropy,sequence_nll,auroc,0.0018568144409831788,-0.003510093452858615,0.007250758369267979,Inconclusive
+Sampled Mean NLL,Sequence NLL,predictive_entropy,sequence_nll,average_precision,0.003589931091130927,-0.010900875105066507,0.018359139658315735,Inconclusive
+Sampled Mean NLL,Sequence NLL,predictive_entropy,sequence_nll,aurc,0.0005229314335157831,-0.0013431209308065655,0.002420533539727685,Inconclusive
+Sampled Mean NLL,Length-normalized Sampled Mean NLL,predictive_entropy,length_normalized_predictive_entropy,auroc,-0.002190088827826342,-0.012895848353352422,0.008442724416089644,Inconclusive
+Sampled Mean NLL,Length-normalized Sampled Mean NLL,predictive_entropy,length_normalized_predictive_entropy,average_precision,-0.02178413556415215,-0.0531949159985429,0.01010723038544269,Inconclusive
+Sampled Mean NLL,Length-normalized Sampled Mean NLL,predictive_entropy,length_normalized_predictive_entropy,aurc,-0.0016089641246472275,-0.005642735586123632,0.0025701860033955667,Inconclusive
+Sequence NLL,Main Answer Length,sequence_nll,main_answer_tokens,auroc,0.2586515310217241,0.21819423095234863,0.29705859847918054,A better
+Sequence NLL,Main Answer Length,sequence_nll,main_answer_tokens,average_precision,0.2716247395202649,0.23231124249306104,0.31073691062734116,A better
+Sequence NLL,Main Answer Length,sequence_nll,main_answer_tokens,aurc,0.18340879606444987,0.15240604868295912,0.21265000877983256,A better
+Sampled Mean NLL,Mean Sampled Answer Length,predictive_entropy,mean_sampled_tokens,auroc,0.23766544692775426,0.20064061798593458,0.275821368329411,A better
+Sampled Mean NLL,Mean Sampled Answer Length,predictive_entropy,mean_sampled_tokens,average_precision,0.2583949717612226,0.21889539400892086,0.3004424754998939,A better
+Sampled Mean NLL,Mean Sampled Answer Length,predictive_entropy,mean_sampled_tokens,aurc,0.1587216045136241,0.13143091496853207,0.18727645209581156,A better

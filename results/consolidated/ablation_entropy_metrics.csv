@@ -1,0 +1,5 @@
+score_column,method,auroc,average_precision,aurc
+lexical_entropy,Lexical Entropy,0.7745173404577075,0.805733586175355,0.3740159701368429
+raw_lexical_entropy,Controlled Lexical Entropy,0.7726459320496019,0.8046000468317398,0.37518237088716305
+discrete_semantic_entropy,Discrete Semantic Entropy,0.7669907500756125,0.7939480280231463,0.38085731803804895
+probability_weighted_semantic_entropy,Probability-weighted Semantic Entropy,0.7639441980038311,0.7896903304890397,0.3817877591705727
