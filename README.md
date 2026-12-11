@@ -1,75 +1,42 @@
 # Semantic Uncertainty Estimation for LLM Generation
 
-## Project Overview
-
-This research project investigates uncertainty estimation methods for large language model generation. The main objective is to compare existing approaches and evaluate their ability to detect incorrect LLM-generated answers.
+Research project exploring uncertainty estimation methods for detecting incorrect LLM-generated answers.
 
 ## Experimental Setup
 
-- **LLM:** Qwen3-8B (BF16)
-- **Dataset:** TriviaQA
-- **Task:** Closed-book Question Answering
-- **Pilot dataset:** 100 questions
-- **Planned experimental dataset:** 1,000 questions
-- **Sampled responses per question:** 10
-- **Frameworks:** MLX, PyTorch, Hugging Face Transformers
+- **Model:** Qwen3-8B
+- **Dataset:** TriviaQA (1,000 questions)
+- **Sampling:** 10 responses per question
+- **Metrics:** AUROC, AP, AURC
 
-## Uncertainty Estimation Methods
+## Research Directions
 
-### Lexical-based Methods
+- Comparison of lexical, predictive, semantic, and self-reported uncertainty.
+- NLI-based and embedding-based semantic entropy, hard and soft clustering.
+- Correlation, complementarity, and ensemble analysis.
+- Ablation studies on answer length, generation count, and correctness annotation.
 
-- Jaccard Distance
-- ROUGE-L Distance
-- Lexical Entropy
-- Unique Answer Uncertainty
+## Key Findings
 
-### Verbalized Confidence
+- Probability-based methods achieve the highest AUROC (~0.852).
+- Semantic entropy benefits from more accurate correctness annotation.
+- NLI achieves higher semantic equivalence F1, while embeddings achieve higher pair-level AUROC.
+- Ensemble methods provide negligible improvement over individual probability-based methods.
 
-- Self-reported Confidence
-- Self-reported Uncertainty
+## Repository Structure
 
-### Probability-based Methods
+- `notebooks/` — experiments and analysis
+- `results/` — experimental results
+- `configs/` — experiment configurations
+- `data/` — datasets and generated responses (stored locally)
 
-- Sequence Negative Log-Likelihood
-- Mean Token Negative Log-Likelihood
-- Predictive Entropy
-- Length-normalized Predictive Entropy
+## Installation
 
-### Semantic-based Methods
+```bash
+pip install -r requirements.txt
+jupyter lab
+```
 
-- Discrete Semantic Entropy
-- Maximum Cluster Uncertainty
-- Probability-weighted Semantic Entropy
+Response generation uses MLX for Apple Silicon. Some notebooks require precomputed data artifacts.
 
-Semantic clustering is performed using bidirectional entailment with DeBERTa.
-
-## Evaluation Metrics
-
-- Exact Match
-- Token F1
-- AUROC
-- Average Precision
-- Expected Calibration Error
-- Brier Score
-- AURC (planned)
-
-## Project Structure
-
-| Directory | Description |
-|---|---|
-| `notebooks/` | Experimental Jupyter notebooks |
-| `data/` | Local datasets and generated responses |
-| `configs/` | Experimental configurations |
-| `results/` | Evaluation metrics and experimental results |
-| `src/` | Reusable implementation components |
-
-## Current Status
-
-The pilot experiment on 100 TriviaQA questions has been completed. Lexical, probability-based, verbalized, and semantic uncertainty estimation methods have been implemented.
-
-Further work includes comprehensive evaluation, semantic clustering analysis, method combination, and experiments on the full dataset.
-
-## References
-
-- Kuhn et al. (2023). Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation.
-- Farquhar et al. (2024). Detecting hallucinations in large language models using semantic entropy.
+Original notebooks are available in the `archive/pre-refactoring` branch.
